@@ -22,7 +22,7 @@ Severidade            1-2 (Remota) /  3-4 (Pouca)  /  5-6 (Moderada) /  7-8 (Alt
                                                             
 9-10 (Catastrófica)                                         
                                                             
-7-8 (Crítica)                                                 F1
+7-8 (Crítica) - - - - - - - - - - - - - - - - - - - - - - - F1
 
 5-6 (Moderada)
 
