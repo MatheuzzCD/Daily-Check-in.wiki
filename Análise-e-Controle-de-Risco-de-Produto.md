@@ -19,10 +19,10 @@ Ações Recomendadas: Implementar mecanismo de retry automático e cache local.
 Matriz FMEA (F1(ID) possui Severidade 8 e Ocorrência 6.)
 
 Severidade            1-2 (Remota) /  3-4 (Pouca)  /  5-6 (Moderada) /  7-8 (Alta)  /  9-10 (Quase Certa)                                                 
-                                                            -
-9-10 (Catastrófica)                                         -
-                                                            -
-7-8 (Crítica) - - - - - - - - - - - - - - - - - - - - - - - F1
+                                                            
+9-10 (Catastrófica)                                         
+                                                            
+7-8 (Crítica)                                                 F1
 
 5-6 (Moderada)
 
@@ -30,6 +30,6 @@ Severidade            1-2 (Remota) /  3-4 (Pouca)  /  5-6 (Moderada) /  7-8 (Alt
 
 1-2 (Insignificante)
 
----------------------------------------------------------------------------------------------------------------
+
 
 
