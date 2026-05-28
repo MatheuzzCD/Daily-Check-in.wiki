@@ -2,8 +2,8 @@
 
 - Implementar um serviço automatizado (job agendado) para checar o status do check-in em horários predefinidos.
 
-- Ausentar o usuário e familiares (ou contato direto de emergência) de enganos desnecessários, fornecendo habilitavelmente a 1°a chamada ao check-in em caso de não ser respondida, em 20mins a 2°a chamada. 
+- Reduzir alarmes falsos através de um sistema progressivo de alertas, disparando uma segunda tentativa de contato com o respondente antes de notificar o cuidador.
 
 - Disparar notificações em tempo real para os contatos de emergência caso o check-in não ocorra.
 
-- Fornecer ao contato de emergência a possibilidade de 2 check-in´s extras diários sem restrição de horário.
+- Permitir que o cuidador solicite manualmente até 2 checagens de status extras por dia, fora do horário agendado.
