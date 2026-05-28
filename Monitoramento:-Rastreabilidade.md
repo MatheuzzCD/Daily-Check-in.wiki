@@ -1,5 +1,7 @@
 Matriz de Rastreabilidade
-Estados: P: Pendente | C: Em construção | I: Implementado | A: Aprovado | R: Reprovado | -: Não se aplica
+Estados:
+
+ P: Pendente | C: Em construção | I: Implementado | A: Aprovado | R: Reprovado | -: Não se aplica
 
 Teste ------------------------------- R1 ---------------------------------- F1
 
