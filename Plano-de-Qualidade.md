@@ -1,20 +1,44 @@
-Plano de Qualidade (Baseado na ISO/IEC 25010)
-1. Identificação e Justificativa dos Atributos Relevantes
-Atributo Selecionado: Confiabilidade / Disponibilidade (Subcaracterística da ISO/IEC 25010).
-Justificativa: Como o sistema é voltado para a segurança e monitoramento passivo de idosos, a Disponibilidade é o atributo mais crítico. Se o servidor estiver fora do ar no momento do check-in ou do disparo dos alertas, o sistema falhará em sua proposta de valor, gerando falsos alarmes ou deixando de notificar emergências reais.
+# Plano de Qualidade (Baseado na ISO/IEC 25010)
 
-2. Definição de Metas Quantitativas e Critérios Mensuráveis
-Meta de Disponibilidade (Uptime): Alcançar 99,5% de disponibilidade mensal nos servidores da API durante a janela crítica de checagem (das 06:00 às 12:00).
-Critério de Aceitação: O tempo total de inatividade (downtime) não deve ultrapassar 54 minutos acumulados ao longo do mês dentro do horário estabelecido.
+Este documento estabelece as metas, métricas e metodologias para a garantia da qualidade do produto, utilizando como referência a norma internacional ISO/IEC 25010.
 
-3. Descrição das Métricas Utilizadas
-Métrica de Uptime ($A$): Calculada através da fórmula: Tempo Total Disponível - Tempo de Inatividade / Tempo Total Disponível, tudo isso multiplicado por 100
-Métrica de Sucesso de Requisições (RSR): Percentual de requisições enviadas pelo aplicativo de check-in que retornam com sucesso (HTTP 200 OK) sobre o total de requisições enviadas.
+---
 
-4. Metodologia de Validação, Ferramentas e Procedimentos (No Âmbito da Disciplina)
-Procedimento: Simulação de requisições de check-in para validar a resiliência do endpoint.
-Ferramenta: Postman (ou scripts automatizados). Será executada uma coleção de testes automatizados (Collection Runner) disparando chamadas repetidas para a API de check-in, avaliando se a taxa de erro de resposta do servidor é igual a 0%.
+## 1. Identificação e Justificativa do Atributo
+* **Atributo Selecionado:** Confiabilidade / **Disponibilidade** (Subcaracterística da ISO/IEC 25010).
+* **Justificativa:** Como o sistema é voltado para a segurança e monitoramento passivo de idosos, a Disponibilidade é o fator mais crítico do produto. Se o servidor estiver fora do ar no momento do check-in ou durante o processamento das rotinas agendadas, o ecossistema falhará em sua proposta de valor principal, gerando alarmes falsos ou deixando de reportar emergências reais.
 
-5. Cenário Real / Profissional (Não Viável na Disciplina)
-Como seria aplicado em Produção: Em um cenário de mercado real, a validação não seria feita apenas de forma manual ou simulada no Postman. Utilizaríamos ferramentas profissionais de monitoramento sintético e APM (como New Relic, Datadog ou UptimeRobot).
-Procedimento Real: Essas ferramentas realizam disparos geodistribuídos a cada 1 minuto em direção ao servidor de check-in, 24 horas por dia, 7 dias por semana. Caso o servidor fique fora do ar por mais de 30 segundos, o sistema profissional dispara alertas automáticos via PagerDuty ou Slack para a equipe de engenharia de plantão para correção imediata do ambiente antes que os usuários idosos sejam afetados.
+---
+
+## 2. Metas Quantitativas e Critérios Mensuráveis
+* **Meta de Disponibilidade (Uptime):** Alcançar **99,5%** de disponibilidade mensal nos servidores da API durante a janela crítica de checagem (especificamente das 06:00 às 12:00).
+* **Critério de Aceitação:** O tempo total de inatividade (*downtime*) não deve ultrapassar o limite máximo de **54 minutos acumulados** ao longo do mês dentro do intervalo horário estabelecido.
+
+---
+
+## 3. Descrição das Métricas Utilizadas
+
+### 📐 Métrica de Uptime ($A$)
+Mede a fração de tempo que o sistema permanece operacional. Calculada através da equação matemática:
+
+$$A = \left( \frac{\text{Tempo Total Disponível} - \text{Tempo de Inatividade}}{\text{Tempo Total Disponível}} \right) \times 100$$
+
+### 📊 Métrica de Sucesso de Requisições (RSR)
+Percentual de requisições enviadas pelo aplicativo de check-in que retornam com status de sucesso (`HTTP 200 OK`) em relação ao total absoluto de requisições disparadas pelo cliente.
+
+---
+
+## 4. Validação e Ferramentas (Âmbito da Disciplina)
+* **Procedimento:** Execução de simulações de requisições de check-in para validar a resiliência e estabilidade do endpoint da API.
+* **Ferramenta Utilizada:** `Postman` (via *Collection Runner*).
+* **Execução:** Será configurada e disparada uma coleção de testes automatizados realizando chamadas repetidas e simultâneas para o servidor, avaliando se a taxa de erro de resposta sob estresse é estritamente igual a **0%**.
+
+---
+
+## 🏢 Cenário Profissional (Não viável no âmbito acadêmico)
+
+> 🚀 **Abordagem de Mercado (Ambiente de Produção)**
+> 
+> Em um cenário corporativo real, a validação de disponibilidade não dependeria de testes manuais ou locais via Postman. A engenharia de operações adotaria soluções de **Monitoramento Sintético** e ferramentas de **APM** (*Application Performance Monitoring*), tais como **New Relic**, **Datadog** ou **UptimeRobot**.
+> 
+> **Procedimento Automatizado:** Essas plataformas realizam pings e requisições geodistribuídas automatizadas a cada 1 minuto (24/7) contra a API do produto. Caso ocorra uma queda de conectividade superior a 30 segundos, o monitor integrado aciona automaticamente plataformas de incidentes (como o **PagerDuty** ou alertas críticos no **Slack**) notificando a equipe de infraestrutura em regime de plantão para a rápida mitigação do problema.
