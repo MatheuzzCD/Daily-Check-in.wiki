@@ -1,9 +1,20 @@
-- Disponibilizar uma interface extremamente simples (um único botão) para o usuário idoso.
+# Metas do Projeto: Objetivos Específicos
 
-- Implementar um serviço automatizado (job agendado) para checar o status do check-in em horários predefinidos.
+Este documento detalha os objetivos técnicos e funcionais necessários para a viabilização do sistema, divididos entre a experiência do usuário e a inteligência dos serviços em segundo plano.
 
-- Reduzir alarmes falsos através de um sistema progressivo de alertas, disparando uma segunda tentativa de contato com o respondente antes de notificar o cuidador.
+---
 
-- Disparar notificações em tempo real para os contatos de emergência caso o check-in não ocorra.
+### 📱 Experiência do Usuário (Front-End)
+* **Interface Simplificada:** Disponibilizar uma interface extremamente minimalista e de alta acessibilidade (focada em um único botão principal) para o usuário Respondente (Idoso).
+* **Interação Ativa do Cuidador:** Permitir que o Cuidador solicite manualmente até 2 checagens de status extras por dia, sem restrição de horário, direto pelo aplicativo.
 
-- Permitir que o cuidador solicite manualmente até 2 checagens de status extras por dia, fora do horário agendado.
+---
+
+### ⚙️ Automação e Inteligência (Back-End)
+* **Monitoramento Automatizado:** Implementar um serviço agendado (*job agendado / cron*) responsável por checar o banco de dados e validar o status do check-in nos horários predefinidos.
+* **Comunicação em Tempo Real:** Disparar notificações push ou alertas instantâneos para os contatos de emergência (Cuidadores) caso o protocolo final de ausência de resposta seja acionado.
+
+---
+
+### 🛡️ Resiliência e Confiabilidade
+* **Sistema Progressivo de Alertas:** Reduzir drasticamente a ocorrência de alarmes falsos criando uma rotina progressiva de tentativas, disparando obrigatoriamente uma segunda chamada ao Respondente antes de notificar formalmente o Cuidador.
