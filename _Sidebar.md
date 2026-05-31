@@ -9,7 +9,7 @@
 * [[Histórias de Usuário]]
 * [[Modelagem]]
 * [[Modelo de Caso de Teste]]
-* [[Configuração]]
+* [[Monitoramento: Rastreabilidade]]
 * [[Configuração]]
 ### 🛠️ 
 * [[Contribuição]]
