@@ -12,5 +12,5 @@
 * [[Monitoramento: Rastreabilidade]]
 * [[Plano de Qualidade]]
 ### 🛠️ 
-* [[Contribuição]]
-* [[Roadmap]]
+* [[Regras de Negócio]]
+* [[Requisitos funcionais]]
