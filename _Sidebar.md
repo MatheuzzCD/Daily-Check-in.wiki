@@ -3,12 +3,12 @@
 
 ### 📖 Guia do Usuário
 * [[Objetivo Geral da Aplicação]]
-* [[Primeiros Passos]]
-
-### ⚙️ Ajustes e Opções
+* [[Objetivos Específicos]]
 * [[Configuração]]
 * [[Personalização]]
-
-### 🛠️ Comunidade e Futuro
+* [[Configuração]]
+* [[Configuração]]
+* [[Configuração]]
+### 🛠️ 
 * [[Contribuição]]
 * [[Roadmap]]
