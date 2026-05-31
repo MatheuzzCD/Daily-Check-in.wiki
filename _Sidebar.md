@@ -11,6 +11,6 @@
 * [[Modelo de Caso de Teste]]
 * [[Monitoramento: Rastreabilidade]]
 * [[Plano de Qualidade]]
-### 🛠️ 
+### 🛠️ Tecnologias Chave do Ecossistema
 * [[Regras de Negócio]]
 * [[Requisitos funcionais]]
