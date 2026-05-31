@@ -8,7 +8,7 @@
 * [[Controle de Risco]]
 * [[Histórias de Usuário]]
 * [[Modelagem]]
-* [[[Modelo de Caso de Teste]]
+* [[Modelo de Caso de Teste]]
 * [[Configuração]]
 * [[Configuração]]
 ### 🛠️ 
