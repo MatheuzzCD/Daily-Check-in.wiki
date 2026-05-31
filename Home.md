@@ -32,4 +32,6 @@ Escolha por onde começar:
 ---
 
 ## 📸 Preview
-*(Insira aqui um GIF ou uma imagem do seu sistema funcionando)*
+*(Insira aqui um GIF 
+<img width="1920" height="953" alt="screencapture-localhost-5173-2026-05-31-20_04_29" src="https://github.com/user-attachments/assets/3ae8c73f-6aae-4085-a9c3-790a8dec1d3d" />
+ou uma imagem do seu sistema funcionando)*
