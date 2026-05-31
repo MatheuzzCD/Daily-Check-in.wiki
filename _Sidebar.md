@@ -5,7 +5,7 @@
 * [[Objetivo Geral da Aplicação]]
 * [[Objetivos Específicos]]
 * [[[Análise e Controle de Risco de Produto]]
-* [[Personalização]]
+* [[[Controle de Risco]]
 * [[Configuração]]
 * [[Configuração]]
 * [[Configuração]]
