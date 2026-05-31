@@ -10,7 +10,7 @@
 * [[Modelagem]]
 * [[Modelo de Caso de Teste]]
 * [[Monitoramento: Rastreabilidade]]
-* [[Configuração]]
+* [[Plano de Qualidade]]
 ### 🛠️ 
 * [[Contribuição]]
 * [[Roadmap]]
