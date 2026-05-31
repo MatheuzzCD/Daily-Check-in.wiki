@@ -14,7 +14,7 @@
 ---
 
 ## 🎯 Sobre o Projeto
-O **Daily Check-in** é uma solução voltada para... *(descreva aqui em 2 linhas o principal problema que ele resolve)*.
+O **Daily Check-in** é uma solução voltada para o cuidado diário de idosos.
 
 ## 🚀 Guia Rápido
 Escolha por onde começar:
