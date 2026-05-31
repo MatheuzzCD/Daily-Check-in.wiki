@@ -4,7 +4,7 @@
 ### 📖 Guia do Usuário
 * [[Objetivo Geral da Aplicação]]
 * [[Objetivos Específicos]]
-* [[Configuração]]
+* [[[Análise e Controle de Risco de Produto]]
 * [[Personalização]]
 * [[Configuração]]
 * [[Configuração]]
