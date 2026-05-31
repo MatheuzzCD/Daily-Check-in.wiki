@@ -6,7 +6,7 @@
 * [[Objetivos Específicos]]
 * [[[Análise e Controle de Risco de Produto]]
 * [[[Controle de Risco]]
-* [[Configuração]]
+* [[[Histórias de Usuário]]
 * [[Configuração]]
 * [[Configuração]]
 ### 🛠️ 
