@@ -2,7 +2,7 @@
 * [[Home]]
 
 ### 📖 Guia do Usuário
-* [[Instalação]]
+* [[Objetivo Geral da Aplicação]]
 * [[Primeiros Passos]]
 
 ### ⚙️ Ajustes e Opções
