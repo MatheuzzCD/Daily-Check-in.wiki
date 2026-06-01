@@ -40,3 +40,5 @@ json
   "password": "123456"
 }
 Resultado esperado: 401 Unauthorized com mensagem "Credenciais inválidas".
+
+contribuição - gustavo
