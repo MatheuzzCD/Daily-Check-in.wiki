@@ -20,6 +20,6 @@
 
 ## Teste de Interface 2 — Login (Email Inválido)
 
-- [Pergunta 12 — Modelagem]
+- [Pergunta 12 — Modelagem] https://github.com/MatheuzzCD/Daily-Check-in/wiki/Modelagem-Teste-Interface-%E2%80%90-(Lu%C3%ADs-Felipe)-(2) 
 - [Pergunta 13 — Implementação Robot Framework]
 - [Pergunta 14 — Relatório de Execução]
