@@ -14,3 +14,5 @@
 ### 🛠️ Tecnologias Chave do Ecossistema
 * [[Regras de Negócio]]
 * [[Requisitos funcionais]]
+###testes
+* [[Modelagem de Teste de API]]
