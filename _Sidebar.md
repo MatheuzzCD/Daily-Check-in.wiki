@@ -17,3 +17,4 @@
 
 ### testes
 * [[Modelagem de Teste de API]]
+* [[Documentação do Endpoint]]
