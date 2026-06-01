@@ -7,7 +7,7 @@ POST /api/auth/register
  Ferramenta / Postman 
  Ambiente = Local |
  Base URL = http://localhost:3333 |
- Data de execução = 28/05/2026
+ Data de execução = 01/06/2026
 
 ## Casos de Teste e Evidências
 
