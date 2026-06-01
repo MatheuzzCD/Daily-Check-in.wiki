@@ -34,9 +34,11 @@
 ## Arquivos de Evidência
  Arquivo / Descrição / Link 
 ============================
-| report.html - Resumo da execução = 
-| log.html - Log detalhado = 
-| output.xml - Resultado bruto = 
+ report.html - Resumo da execução = https://github.com/MatheuzzCD/Daily-Check-in/blob/main/Teste-Robot-Luis-02/report.html
+
+ log.html - Log detalhado = https://github.com/MatheuzzCD/Daily-Check-in/blob/main/Teste-Robot-Luis-02/log.html
+
+ output.xml - Resultado bruto = https://github.com/MatheuzzCD/Daily-Check-in/blob/main/Teste-Robot-Luis-02/output.xml
 
 ## Resumo dos Resultados
  Total de testes / Aprovados / Reprovados 
