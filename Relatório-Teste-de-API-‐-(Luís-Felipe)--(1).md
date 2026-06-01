@@ -16,22 +16,20 @@ POST /api/auth/register
 - **Resultado obtido:** 201 + token + user
 - **Status:** ✅ Aprovado
 
-![CT01](link-da-sua-imagem-ct01)
+<img width="1366" height="726" alt="CT01-cadastro-sucesso" src="https://github.com/user-attachments/assets/ddf0714c-befd-4aba-bf52-11f0576e4799" />
 
 ### CT02 — Cadastro com role CUIDADOR
 - **Resultado esperado:** 201 + token + user
 - **Resultado obtido:** 201 + token + user
 - **Status:** ✅ Aprovado
 
-![CT02](link-da-sua-imagem-ct02)
-
+<img width="1366" height="725" alt="CT02-cadastro-cuidador" src="https://github.com/user-attachments/assets/d4a06026-48fb-402e-a85c-c4eb8ca2edc5" />
 ### CT03 — Cadastro sem role (padrão RESPONDENTE)
 - **Resultado esperado:** 201 + role padrão RESPONDENTE
 - **Resultado obtido:** 201 + role padrão RESPONDENTE
 - **Status:** ✅ Aprovado
 
-![CT03](link-da-sua-imagem-ct03)
-
+<img width="1366" height="728" alt="CT03-cadastro-sem-role" src="https://github.com/user-attachments/assets/7b50d3c7-6a91-4fe7-84f3-a328526da7f5" />
 Resumo dos Resultados
  Total de testes / Aprovados / Reprovados 
 ============================================
