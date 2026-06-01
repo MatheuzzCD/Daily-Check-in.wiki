@@ -4,7 +4,7 @@
 https://github.com/MatheuzzCD/Daily-Check-in/tree/main/testes-robot
 
 ## Código
-
+´´´
 *** Settings ***
 Library    SeleniumLibrary
 
@@ -27,7 +27,7 @@ CT01 - Login valido deve redirecionar para Home e exibir titulo
     Wait Until Location Is    ${URL_HOME}    timeout=5s
     Wait Until Element Is Visible    ${TITULO}    timeout=5s
     Element Should Be Visible    ${TITULO}
-
+´´´
 ## Comando de execução
 ```bash
 python -m robot login_home.robot
