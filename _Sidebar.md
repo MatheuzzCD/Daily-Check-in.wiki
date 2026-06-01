@@ -16,5 +16,6 @@
 * [[Requisitos funcionais]]
 
 ### testes
+* [[Luís Felipe - Testes]]
 * [[Modelagem de Teste de API]]
 * [[Documentação do Endpoint]]
