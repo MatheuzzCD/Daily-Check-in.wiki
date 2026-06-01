@@ -34,9 +34,9 @@
 ## Arquivos de Evidência
  Arquivo / Descrição / Link 
 ============================
-| report.html / Resumo da execução = 
-| log.html / Log detalhado = 
-| output.xml / Resultado bruto = 
+| report.html - Resumo da execução = 
+| log.html - Log detalhado = 
+| output.xml - Resultado bruto = 
 
 ## Resumo dos Resultados
  Total de testes / Aprovados / Reprovados 
