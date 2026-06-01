@@ -22,4 +22,4 @@
 
 - [Pergunta 12 — Modelagem] https://github.com/MatheuzzCD/Daily-Check-in/wiki/Modelagem-Teste-Interface-%E2%80%90-(Lu%C3%ADs-Felipe)-(2) 
 - [Pergunta 13 — Implementação Robot Framework] https://github.com/MatheuzzCD/Daily-Check-in/wiki/Implementa%C3%A7%C3%A3o-Robot-Interface-%E2%80%90-(Lu%C3%ADs-Felipe)-(2) 
-- [Pergunta 14 — Relatório de Execução] 
+- [Pergunta 14 — Relatório de Execução] https://github.com/MatheuzzCD/Daily-Check-in/wiki/Relat%C3%B3rio-Teste-Interface-%E2%80%90-(Lu%C3%ADs-Felipe)-(2)
