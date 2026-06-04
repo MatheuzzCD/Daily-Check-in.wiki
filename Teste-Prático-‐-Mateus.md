@@ -486,11 +486,7 @@ python -m robot login_senha_errada.robot
 
 ## Arquivos de Evidência
 
-| Arquivo     | Descrição                    |
-| ----------- | ------------------------------ |
-| report.html | Resumo executivo da execução |
-| log.html    | Log detalhado da execução    |
-| output.xml  | Resultado bruto da execução  |
+https://github.com/MatheuzzCD/Daily-Check-in/tree/main/(%20Mateus%20)%20Relatorios%20de%20teste%20-%20login%20com%20senha%20errada
 
 ## Resumo dos Resultados
 
@@ -640,11 +636,7 @@ python -m robot login_campos_vazios.robot
 
 ## Arquivos de Evidência
 
-| Arquivo     | Descrição                    |
-| ----------- | ------------------------------ |
-| report.html | Resumo executivo da execução |
-| log.html    | Log detalhado da execução    |
-| output.xml  | Resultado bruto da execução  |
+https://github.com/MatheuzzCD/Daily-Check-in/tree/main/(%20Mateus%20)%20Relatorios%20de%20teste%20-%20login%20com%20campos%20vazios
 
 ## Resumo dos Resultados
 
