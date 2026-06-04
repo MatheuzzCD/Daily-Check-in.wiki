@@ -15,7 +15,8 @@
 * [[Regras de Negócio]]
 * [[Requisitos funcionais]]
 
-### testes
+### Testes
+
 * [[Testes Luís Felipe]]
-* [[Modelagem de Teste de API]]
-* [[Documentação do Endpoint]]
+* [[Teste Prático ‐ Mateus]]
+
