@@ -154,3 +154,11 @@ Conteúdo:
 Resultado do Check-in.
 Screenshots.
 Links para report.html, log.html e output.xml.
+
+Os arquivos de evidência gerados pelo Robot Framework estão disponíveis nos links abaixo (contêm os resultados de todos os testes de interface, incluindo login e botão "Estou bem"):
+
+- [report.html](https://raw.githubusercontent.com/seu-usuario/daily-checkin-senior/main/tests/results/report.html)
+- [log.html](https://raw.githubusercontent.com/seu-usuario/daily-checkin-senior/main/tests/results/log.html)
+- [output.xml](https://github.com/seu-usuario/daily-checkin-senior/blob/main/tests/results/output.xml)
+
+Para visualizar o `report.html` diretamente, use o [HTML Preview](https://htmlpreview.github.io/?https://raw.githubusercontent.com/seu-usuario/daily-checkin-senior/main/tests/results/report.html).
