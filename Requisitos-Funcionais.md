@@ -23,4 +23,4 @@ Cenário: Respondente realiza o check-in regular com sucesso
   E ele ainda não realizou a confirmação de status no dia atual
   Quando ele clicar no botão "Estou bem"
   Então o sistema deve registrar o check-in no banco de dados com a data e hora atuais
-  E deve exibir uma mensagem de confirmação em tela: "Obrigado! Tenha um ótimo dia."mação "Obrigado! Tenha um ótimo dia."
+  E deve exibir uma mensagem de confirmação em tela: "Obrigado! Tenha um ótimo dia."
