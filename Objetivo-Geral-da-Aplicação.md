@@ -4,7 +4,7 @@
 
 > 💡 **Proposta de Valor**
 > 
-> O objetivo deste produto é fornecer uma solução tecnológica de monitoramento passivo para idosos que moram sozinhos, permitindo que eles informem diariamente seu bem-estar com apenas um clique, garantindo tranquilidade aos familiares através de alertas automáticos em caso de ausência de resposta.
+> O objetivo deste produto é fornecer uma solução tecnológica de monitoramento para idosos que moram sozinhos, permitindo que eles informem diariamente seu bem-estar com apenas um clique, garantindo tranquilidade aos familiares através de alertas automáticos em caso de ausência de resposta.
 
 ---
 
