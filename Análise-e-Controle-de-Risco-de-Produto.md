@@ -11,7 +11,7 @@ $$\text{RPN} = \text{Severidade (S)} \times \text{Ocorrência (O)} \times \text{
 
 | Função do Produto | ID | Modo de Falha (Produto) | Efeito Potencial da Falha | S | Causa Potencial | O | Controle Atual / Teste | D | RPN | Ações Recomendadas |
 | :--- | :---: | :--- | :--- | :---: | :--- | :---: | :--- | :---: | :---: | :--- |
-| Enviar status de bem-estar ao clicar no botão. | **F1** | Perda de conectividade local do app (Timeout da requisição). | O check-in não chega ao servidor; falso alarme é gerado para o Cuidador. | **8** | Falha na oscilação da rede móvel/Wi-Fi do idoso. | **6** | Notificação local de erro de rede na interface. | **3** | **144** | Implementar mecanismo de *retry* automático e cache local. |
+| Enviar status de bem-estar ao clicar no botão. | **F1** | Perda de conectividade local do app (Timeout da requisição). | O check-in não chega ao servidor; falso alarme é gerado para o Cuidador. | **8** | Falha na oscilação da rede móvel/Wi-Fi do idoso. | **6** | Notificação local de erro de rede na interface. | **3** | **144** | Implementar mecanismo de *retry* automático e cache local. Além disso o mecanismo de Heartbeat |
 
 ---
 
