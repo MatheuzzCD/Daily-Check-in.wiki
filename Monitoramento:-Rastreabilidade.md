@@ -4,12 +4,12 @@ Este documento apresenta a Matriz de Rastreabilidade do projeto, mapeando o rela
 
 ---
 
-### 📋 Legenda de Estados dos Testes
+###  Legenda de Estados dos Testes
 * `P` Pendente | `C` Em construção | `I` Implementado | `A` Aprovado | `R` Reprovado | `-` Não se aplica
 
 ---
 
-### 📊 Matriz de Rastreabilidade
+###  Matriz de Rastreabilidade
 
 | Código do Teste | Descrição do Cenário | R1 | F1 |
 | :---: | :--- | :---: | :---: |
@@ -18,6 +18,6 @@ Este documento apresenta a Matriz de Rastreabilidade do projeto, mapeando o rela
 
 <br>
 
-> 🔍 **Notas de Engenharia:**
+>  **Notas de Engenharia:**
 > * **R1:** Registro de Check-in Diário do Respondente.
 > * **F1:** Perda de conectividade local do aplicativo.
